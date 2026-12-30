@@ -1,0 +1,6 @@
+{
+  "name": "ARL MART",
+  "description": "Your Shopping, Your Choice. Premium black, white, and gold online shopping marketplace by Arslan Malik with curated categories, cart, wishlist, order tracking, affiliate links, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

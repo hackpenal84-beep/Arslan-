@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">ARL MART</string>
+    <string name="tagline">Your Shopping, Your Choice.</string>
+    <string name="owner_name">Arslan Malik</string>
+    <string name="country_label">Pakistan</string>
+    <string name="currency_prefix">Rs.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_profile">Profile</string>
+    <string name="search_hint">Search mobiles, watches, fashion...</string>
+    <string name="affiliate_disclosure_short">Affiliate Disclosure: ARL MART may earn a small commission when you purchase through partner seller links at no extra cost to you.</string>
+    <string name="cd_brand_logo">ARL MART logo</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_cart">Shopping cart</string>
+    <string name="cd_wishlist">Wishlist</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search products</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_product_image">Product photograph</string>
+    <string name="cd_add_to_wishlist">Toggle wishlist</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_edit">Edit item</string>
+    <string name="cd_open_external">Open partner seller link</string>
+</resources>
